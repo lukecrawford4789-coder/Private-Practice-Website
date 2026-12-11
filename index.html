@@ -12,9 +12,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
---bg:light-dark(#ffffff,#121a15);--ink:light-dark(#1d2a22,#eef2ec);--soft:light-dark(#56635a,#b3c1b6);
---deep:light-dark(#34503f,#1f3328);--onDeep:#f5f7f1;--sky:light-dark(#ecf0e6,#1d2b22);
---accent:#e3b779;--line:light-dark(#dbe2d4,#2f4237);--card:light-dark(#ffffff,#18231c);
+--bg:light-dark(#ffffff,#14161e);--ink:light-dark(#1f2230,#eeedf4);--soft:light-dark(#5a5d6e,#b6b6c8);
+--deep:light-dark(#3d4458,#262b38);--onDeep:#f6f5fa;--sky:light-dark(#f1eef8,#23263a);
+--accent:#c3b5e3;--line:light-dark(#dfdcea,#353a4d);--card:light-dark(#ffffff,#1b1e29);
 --ph:light-dark(#fff1c2,#4a3d12);--phInk:light-dark(#5b4300,#ffe7a3)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -38,11 +38,11 @@ p{margin:0 0 1em;max-width:66ch}
 header{position:sticky;top:0;z-index:5;background:var(--deep);color:var(--onDeep);border-bottom:1px solid rgba(255,255,255,.08)}
 nav{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding:12px max(5vw,16px)}
 .brand{font-weight:800;font-size:19px;text-decoration:none;display:flex;align-items:center;gap:10px;margin-right:auto}
-.mark{width:34px;height:34px;border-radius:50%;background:var(--accent);display:grid;place-items:center;color:#2b2112;font-size:15px;font-weight:800}
+.mark{width:34px;height:34px;border-radius:50%;background:var(--accent);display:grid;place-items:center;color:#241d38;font-size:15px;font-weight:800}
 nav .links{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
 nav .links a{text-decoration:none;opacity:.88;padding:10px 0}
 nav .links a:hover{opacity:1;text-decoration:underline}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:999px;background:var(--accent);color:#2b2112;font-weight:700;text-decoration:none;border:0;font:inherit;font-weight:700;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:999px;background:var(--accent);color:#241d38;font-weight:700;text-decoration:none;border:0;font:inherit;font-weight:700;cursor:pointer}
 .btn:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
 @media(max-width:720px){nav .links{display:none}}
@@ -50,10 +50,10 @@ nav .links a:hover{opacity:1;text-decoration:underline}
 /* hero */
 .hero{background:var(--deep);color:var(--onDeep)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,64px);align-items:center}
-.hero p{font-size:19px;color:#d8e2d6}
+.hero p{font-size:19px;color:#dcdbe8}
 .hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
 .hero .ph{background:rgba(255,225,140,.18);color:#ffe29a;outline-color:rgba(255,226,154,.5)}
-.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:32px;font-size:15px;color:#d8e2d6}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:32px;font-size:15px;color:#dcdbe8}
 .facts b{display:block;color:#fff;font-size:17px}
 @media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
 
@@ -74,7 +74,7 @@ nav .links a:hover{opacity:1;text-decoration:underline}
 /* steps */
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:0;margin-top:32px;counter-reset:s}
 .step{padding:0 24px 0 0;position:relative}
-.step .n{width:48px;height:48px;border-radius:50%;background:var(--accent);color:#2b2112;font-weight:800;font-size:20px;display:grid;place-items:center;margin-bottom:16px;position:relative;z-index:1}
+.step .n{width:48px;height:48px;border-radius:50%;background:var(--accent);color:#241d38;font-weight:800;font-size:20px;display:grid;place-items:center;margin-bottom:16px;position:relative;z-index:1}
 .step::before{content:"";position:absolute;top:24px;left:48px;right:0;height:2px;background:var(--line)}
 .step:last-child::before{display:none}
 .step p{color:var(--soft);font-size:16px}
@@ -83,7 +83,7 @@ nav .links a:hover{opacity:1;text-decoration:underline}
 /* fees */
 .fees{background:var(--deep);color:var(--onDeep)}
 .fees .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
-.fees p{color:#d8e2d6}
+.fees p{color:#dcdbe8}
 .fees .ph{background:rgba(255,225,140,.18);color:#ffe29a;outline-color:rgba(255,226,154,.5)}
 .price{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.14);flex-wrap:wrap}
 .price span:last-child{font-weight:700;font-size:20px}
@@ -108,7 +108,7 @@ textarea{min-height:110px;resize:vertical}
 
 /* tags */
 .tags{display:flex;flex-wrap:wrap;gap:8px}.tag{background:var(--sky);border-radius:999px;padding:6px 14px;font-size:15px;font-weight:600}
-footer{background:var(--deep);color:#d8e2d6;font-size:15px}
+footer{background:var(--deep);color:#dcdbe8;font-size:15px}
 footer .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between}
 footer .ph{background:rgba(255,225,140,.18);color:#ffe29a;outline-color:rgba(255,226,154,.5)}
 </style>
@@ -145,9 +145,9 @@ footer .ph{background:rgba(255,225,140,.18);color:#ffe29a;outline-color:rgba(255
 
     <svg viewBox="0 0 560 440" role="img" aria-label="Illustration of a calm, sunlit therapy office with two armchairs, a desk, a plant and a large window">
       <defs>
-        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6e3c4"/><stop offset="1" stop-color="#fbf3e4"/></linearGradient>
-        <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#44624f"/><stop offset="1" stop-color="#3a5644"/></linearGradient>
-        <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a4234"/><stop offset="1" stop-color="#1f3328"/></linearGradient>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6dcf3"/><stop offset="1" stop-color="#f5f0fa"/></linearGradient>
+        <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a5168"/><stop offset="1" stop-color="#40465b"/></linearGradient>
+        <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#30364a"/><stop offset="1" stop-color="#262b38"/></linearGradient>
         <clipPath id="win"><rect x="250" y="40" width="250" height="220" rx="10"/></clipPath>
       </defs>
       <rect x="0" y="0" width="560" height="440" rx="28" fill="url(#wall)"/>
@@ -156,47 +156,47 @@ footer .ph{background:rgba(255,225,140,.18);color:#ffe29a;outline-color:rgba(255
       <g clip-path="url(#win)">
         <rect x="250" y="40" width="250" height="220" fill="url(#sky)"/>
         <circle cx="430" cy="120" r="34" fill="#fff6ea"/>
-        <path d="M250 210 Q300 170 350 200 T450 190 T520 200 V260 H250Z" fill="#d9c39a"/>
-        <path d="M250 235 Q320 205 390 230 T520 225 V260 H250Z" fill="#c7ad84"/>
+        <path d="M250 210 Q300 170 350 200 T450 190 T520 200 V260 H250Z" fill="#c9bde0"/>
+        <path d="M250 235 Q320 205 390 230 T520 225 V260 H250Z" fill="#b2a5cf"/>
       </g>
-      <rect x="250" y="40" width="250" height="220" rx="10" fill="none" stroke="#f1f1e8" stroke-width="8"/>
-      <line x1="375" y1="40" x2="375" y2="260" stroke="#f1f1e8" stroke-width="6"/>
-      <line x1="250" y1="150" x2="500" y2="150" stroke="#f1f1e8" stroke-width="6"/>
-      <rect x="240" y="258" width="270" height="12" rx="4" fill="#f1f1e8"/>
+      <rect x="250" y="40" width="250" height="220" rx="10" fill="none" stroke="#f1eff6" stroke-width="8"/>
+      <line x1="375" y1="40" x2="375" y2="260" stroke="#f1eff6" stroke-width="6"/>
+      <line x1="250" y1="150" x2="500" y2="150" stroke="#f1eff6" stroke-width="6"/>
+      <rect x="240" y="258" width="270" height="12" rx="4" fill="#f1eff6"/>
       <!-- light on floor -->
-      <path d="M260 330 L500 330 L560 420 L330 420Z" fill="#f6e3c4" opacity=".12"/>
+      <path d="M260 330 L500 330 L560 420 L330 420Z" fill="#e6dcf3" opacity=".12"/>
       <!-- frame art -->
-      <rect x="60" y="70" width="120" height="90" rx="6" fill="#2a4234"/>
-      <rect x="70" y="80" width="100" height="70" rx="3" fill="#e3b779" opacity=".85"/>
-      <circle cx="140" cy="102" r="12" fill="#fdf0d8"/>
-      <path d="M70 150 L110 110 L140 140 L170 120 V150Z" fill="#b08650"/>
+      <rect x="60" y="70" width="120" height="90" rx="6" fill="#30364a"/>
+      <rect x="70" y="80" width="100" height="70" rx="3" fill="#c3b5e3" opacity=".85"/>
+      <circle cx="140" cy="102" r="12" fill="#f3eefa"/>
+      <path d="M70 150 L110 110 L140 140 L170 120 V150Z" fill="#8c7bbd"/>
       <!-- plant -->
-      <path d="M470 330 l-8 -48 h56 l-8 48z" fill="#f1f1e8"/>
-      <path d="M462 282 h56 l-2 8 h-52z" fill="#d6dccb"/>
+      <path d="M470 330 l-8 -48 h56 l-8 48z" fill="#f1eff6"/>
+      <path d="M462 282 h56 l-2 8 h-52z" fill="#d6d3e2"/>
       <path d="M490 282 C470 240 450 230 440 200 C470 210 488 240 490 282Z" fill="#6fae8f"/>
       <path d="M490 282 C500 230 520 215 540 200 C535 240 515 260 490 282Z" fill="#5a9a7b"/>
       <path d="M490 282 C488 240 492 210 500 180 C510 215 504 250 490 282Z" fill="#7fc2a0"/>
       <!-- desk -->
-      <ellipse cx="300" cy="400" rx="80" ry="10" fill="#14211a" opacity=".6"/>
-      <rect x="230" y="320" width="140" height="14" rx="4" fill="#f5f7f1"/>
-      <rect x="240" y="334" width="10" height="64" fill="#d6dccb"/>
-      <rect x="350" y="334" width="10" height="64" fill="#d6dccb"/>
-      <rect x="282" y="300" width="44" height="20" rx="3" fill="#e3b779"/>
-      <rect x="276" y="296" width="56" height="6" rx="3" fill="#f3d9ae"/>
-      <circle cx="350" cy="308" r="10" fill="#f1f1e8"/><rect x="345" y="296" width="10" height="12" fill="#f1f1e8"/>
+      <ellipse cx="300" cy="400" rx="80" ry="10" fill="#1a1d27" opacity=".6"/>
+      <rect x="230" y="320" width="140" height="14" rx="4" fill="#f6f5fa"/>
+      <rect x="240" y="334" width="10" height="64" fill="#d6d3e2"/>
+      <rect x="350" y="334" width="10" height="64" fill="#d6d3e2"/>
+      <rect x="282" y="300" width="44" height="20" rx="3" fill="#c3b5e3"/>
+      <rect x="276" y="296" width="56" height="6" rx="3" fill="#ddd3f0"/>
+      <circle cx="350" cy="308" r="10" fill="#f1eff6"/><rect x="345" y="296" width="10" height="12" fill="#f1eff6"/>
       <!-- chair left -->
-      <ellipse cx="120" cy="410" rx="78" ry="10" fill="#14211a" opacity=".6"/>
-      <path d="M58 300 q0 -40 40 -40 h46 q40 0 40 40 v40 h-126z" fill="#e3b779"/>
-      <path d="M58 300 q0 -40 40 -40 h10 q-30 6 -30 46 v34 h-20z" fill="#c99a5a"/>
-      <rect x="48" y="320" width="146" height="44" rx="14" fill="#ecc68e"/>
-      <rect x="48" y="350" width="146" height="14" rx="7" fill="#c99a5a"/>
-      <rect x="64" y="364" width="8" height="40" fill="#1f3328"/><rect x="170" y="364" width="8" height="40" fill="#1f3328"/>
+      <ellipse cx="120" cy="410" rx="78" ry="10" fill="#1a1d27" opacity=".6"/>
+      <path d="M58 300 q0 -40 40 -40 h46 q40 0 40 40 v40 h-126z" fill="#c3b5e3"/>
+      <path d="M58 300 q0 -40 40 -40 h10 q-30 6 -30 46 v34 h-20z" fill="#a594cf"/>
+      <rect x="48" y="320" width="146" height="44" rx="14" fill="#cfc3ea"/>
+      <rect x="48" y="350" width="146" height="14" rx="7" fill="#a594cf"/>
+      <rect x="64" y="364" width="8" height="40" fill="#262b38"/><rect x="170" y="364" width="8" height="40" fill="#262b38"/>
       <!-- chair right -->
-      <ellipse cx="455" cy="412" rx="60" ry="8" fill="#14211a" opacity=".6"/>
-      <path d="M410 340 q0 -30 30 -30 h30 q30 0 30 30 v30 h-90z" fill="#f1f1e8"/>
+      <ellipse cx="455" cy="412" rx="60" ry="8" fill="#1a1d27" opacity=".6"/>
+      <path d="M410 340 q0 -30 30 -30 h30 q30 0 30 30 v30 h-90z" fill="#f1eff6"/>
       <rect x="402" y="352" width="106" height="34" rx="12" fill="#ffffff"/>
-      <rect x="402" y="374" width="106" height="12" rx="6" fill="#d6dccb"/>
-      <rect x="414" y="386" width="7" height="24" fill="#1f3328"/><rect x="489" y="386" width="7" height="24" fill="#1f3328"/>
+      <rect x="402" y="374" width="106" height="12" rx="6" fill="#d6d3e2"/>
+      <rect x="414" y="386" width="7" height="24" fill="#262b38"/><rect x="489" y="386" width="7" height="24" fill="#262b38"/>
     </svg>
   </div>
 </section>
@@ -298,12 +298,12 @@ footer .ph{background:rgba(255,225,140,.18);color:#ffe29a;outline-color:rgba(255
 <script>
 {
   const ic = {
-    a:'<svg viewBox="0 0 24 24" fill="none" stroke="#9a7135" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-4.5-7-11a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 6.5-7 11-7 11z"/></svg>',
-    b:'<svg viewBox="0 0 24 24" fill="none" stroke="#9a7135" stroke-width="2" stroke-linecap="round"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>',
-    c:'<svg viewBox="0 0 24 24" fill="none" stroke="#9a7135" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="13" height="11" rx="2"/><path d="M16 9l5-3v10l-5-3"/></svg>',
-    d:'<svg viewBox="0 0 24 24" fill="none" stroke="#9a7135" stroke-width="2" stroke-linecap="round"><path d="M9 4h6M12 4v6M5 20h14l-3-10H8z"/></svg>',
-    e:'<svg viewBox="0 0 24 24" fill="none" stroke="#9a7135" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>',
-    f:'<svg viewBox="0 0 24 24" fill="none" stroke="#9a7135" stroke-width="2" stroke-linecap="round"><path d="M4 12h4l2-5 4 10 2-5h4"/></svg>'
+    a:'<svg viewBox="0 0 24 24" fill="none" stroke="#6e5aa8" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-4.5-7-11a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 6.5-7 11-7 11z"/></svg>',
+    b:'<svg viewBox="0 0 24 24" fill="none" stroke="#6e5aa8" stroke-width="2" stroke-linecap="round"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>',
+    c:'<svg viewBox="0 0 24 24" fill="none" stroke="#6e5aa8" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="13" height="11" rx="2"/><path d="M16 9l5-3v10l-5-3"/></svg>',
+    d:'<svg viewBox="0 0 24 24" fill="none" stroke="#6e5aa8" stroke-width="2" stroke-linecap="round"><path d="M9 4h6M12 4v6M5 20h14l-3-10H8z"/></svg>',
+    e:'<svg viewBox="0 0 24 24" fill="none" stroke="#6e5aa8" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>',
+    f:'<svg viewBox="0 0 24 24" fill="none" stroke="#6e5aa8" stroke-width="2" stroke-linecap="round"><path d="M4 12h4l2-5 4 10 2-5h4"/></svg>'
   };
   const svcs = [
     ['c','Anxiety and stress','Worry, panic, OCD and everyday stress, with practical skills from CBT and exposure and response prevention.'],
