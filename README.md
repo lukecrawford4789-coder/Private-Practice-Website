@@ -14,7 +14,19 @@ Search `index.html` for `class="ph"`. Each one is highlighted text still to conf
 
 When they are all filled in, delete the yellow "Draft preview" line near the top of the page.
 
-The contact form opens the visitor's email app with their request filled in. Before or soon after launch, consider swapping it for a HIPAA-compliant intake or booking form (most therapy EHRs, such as the one you use for notes and billing, include one you can link to).
+## Consultation request form (Google Forms)
+
+The "Open the request form" button links to a Google Form owned by the practice's Google Workspace account, which is covered by the Workspace HIPAA BAA. Until a link is added, the button reads "Request form coming soon" and the page asks visitors to email instead.
+
+To connect your form, open `index.html`, find `const FORM_URL = '';` and paste the form's link between the quotes.
+
+Keep it HIPAA-safe:
+
+- Create and own the form while signed in to your practice Workspace account (not a personal Gmail).
+- In Settings > Responses, set "Collect email addresses" to "Do not collect" (the form asks for contact details itself), and leave "Send responders a copy" off.
+- Make sure the form is not restricted to your organization, or the public cannot open it.
+- Turn on "Get email notifications for new responses". Google's notice only says a response arrived and links to it; read responses inside Forms or a linked Sheet in the same account.
+- Don't install Forms add-ons, and don't forward or copy responses to personal email or other apps.
 
 ## Hosting on Netlify from GitHub (free)
 

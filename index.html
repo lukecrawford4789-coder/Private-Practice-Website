@@ -96,14 +96,10 @@ dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 20px;margin:0 
 dt{font-weight:700}dd{margin:0;color:var(--soft)}
 .hours{display:grid;gap:6px;margin-bottom:24px}
 .hours div{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:6px 0;gap:12px}
-form{background:var(--sky);border-radius:20px;padding:clamp(20px,3vw,36px);display:grid;gap:14px}
-label{font-weight:600;font-size:15px;display:grid;gap:6px}
-input,textarea,select{font:inherit;font-size:16px;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);min-height:46px;width:100%}
-textarea{min-height:110px;resize:vertical}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
-@media(max-width:520px){.two{grid-template-columns:minmax(0,1fr)}}
+.req{background:var(--sky);border-radius:20px;padding:clamp(20px,3vw,36px);display:grid;gap:14px;align-content:start;justify-items:start}
+.req h3,.req p{margin:0}
 .note{font-size:14px;color:var(--soft);margin:0}
-#sent{display:none;background:var(--card);border-radius:12px;padding:14px 16px;font-size:15px}
+.btn[aria-disabled]{opacity:.6;cursor:default;pointer-events:none}
 .emerg{border-left:4px solid var(--accent);padding:12px 16px;background:var(--card);border-radius:0 12px 12px 0;font-size:15px;margin-top:8px}
 
 /* tags */
@@ -263,27 +259,15 @@ footer .ph{background:rgba(255,225,140,.18);color:#ffe29a;outline-color:rgba(255
       </dl>
       <h3>Office hours</h3>
       <div class="hours" id="hours"></div>
-      <div class="emerg">If you are in crisis, call or text 988 (Suicide and Crisis Lifeline), call 911, or go to the nearest emergency room. Please do not use this form for urgent needs.</div>
+      <div class="emerg">If you are in crisis, call or text 988 (Suicide and Crisis Lifeline), call 911, or go to the nearest emergency room. The request form is not monitored around the clock, so please do not use it for urgent needs.</div>
     </div>
 
-    <form id="req" novalidate>
+    <div class="req" id="req">
       <h3>Schedule a free 10-minute phone consultation</h3>
-      <div class="two">
-        <label for="fn">First name<input id="fn" name="fn" autocomplete="given-name" required></label>
-        <label for="ln">Last name<input id="ln" name="ln" autocomplete="family-name" required></label>
-      </div>
-      <div class="two">
-        <label for="em">Email<input id="em" name="em" type="email" autocomplete="email" required></label>
-        <label for="ph">Phone<input id="ph" name="ph" type="tel" autocomplete="tel"></label>
-      </div>
-      <label for="vt">Preferred format
-        <select id="vt" name="vt"><option>In person, St. Petersburg</option><option>Telehealth</option><option>Not sure yet</option></select>
-      </label>
-      <label for="msg">What would you like help with? (a sentence is plenty)<textarea id="msg" name="msg"></textarea></label>
-      <button class="btn" type="submit">Send request</button>
-      <p class="note">Sending opens your email app with your request filled in. Please keep details brief; email is not a secure channel for sensitive health information.</p>
-      <div id="sent" role="status"></div>
-    </form>
+      <p>Fill out a short, private request form. It asks only for your name, how to reach you, your preferred format (in person or telehealth) and a sentence about what brings you in. Dr. Crawford will contact you to set up the call.</p>
+      <a class="btn" id="formlink" href="#" target="_blank" rel="noopener">Open the request form</a>
+      <p class="note" id="formnote">The form is hosted securely by Google Workspace under a HIPAA Business Associate Agreement. Please keep details brief, and do not use it for urgent needs.</p>
+    </div>
   </div>
 </section>
 
@@ -317,7 +301,7 @@ footer .ph{background:rgba(255,225,140,.18);color:#ffe29a;outline-color:rgba(255
     `<div class="svc"><div class="ic">${ic[i]}</div><h3>${t}</h3><p>${d}</p></div>`).join('');
 
   const steps = [
-    ['Free consultation','Send a short message below for a free 10-minute phone call to see if we are a good fit.'],
+    ['Free consultation','Send a short request below for a free 10-minute phone call to see if we are a good fit.'],
     ['Paperwork','You receive intake forms and policies to complete securely before your first session.'],
     ['First session','We talk through your history, concerns and goals, in person or by video.'],
     ['A plan together','We agree on a focused treatment plan and how we will track progress.']
@@ -330,16 +314,17 @@ footer .ph{background:rgba(255,225,140,.18);color:#ffe29a;outline-color:rgba(255
   document.getElementById('hours').innerHTML = hours.map(([d,h]) =>
     `<div><span>${d}</span><span class="ph">${h}</span></div>`).join('');
 
-  const f = document.getElementById('req'), out = document.getElementById('sent');
-  const v = id => document.getElementById(id).value.trim();
-  f.addEventListener('submit', e => {
-    e.preventDefault();
-    out.style.display = 'block';
-    if (!v('fn') || !v('em')) { out.textContent = 'Please add at least your first name and email.'; return; }
-    const body = `Name: ${v('fn')} ${v('ln')}\nEmail: ${v('em')}\nPhone: ${v('ph')}\nPreferred format: ${v('vt')}\n\n${v('msg')}`;
-    location.href = 'mailto:drcrawford@crawfordpsychologicalservices.com?subject=' + encodeURIComponent('Free consultation request') + '&body=' + encodeURIComponent(body);
-    out.textContent = 'Your email app should open with your request filled in. If it does not, email drcrawford@crawfordpsychologicalservices.com directly.';
-  });
+  // Paste the Google Form's share link between the quotes (Send > link icon in Google Forms).
+  const FORM_URL = '';
+  const link = document.getElementById('formlink');
+  if (FORM_URL) {
+    link.href = FORM_URL;
+  } else {
+    link.textContent = 'Request form coming soon';
+    link.removeAttribute('href');
+    link.setAttribute('aria-disabled', 'true');
+    document.getElementById('formnote').textContent = 'Until the form is ready, email drcrawford@crawfordpsychologicalservices.com with your name and the best way to reach you. Please do not include health details by email.';
+  }
 }
 </script>
 </body>
