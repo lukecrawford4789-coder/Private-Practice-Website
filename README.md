@@ -16,9 +16,9 @@ When they are all filled in, delete the yellow "Draft preview" line near the top
 
 ## Consultation request form (Google Forms)
 
-The "Open the request form" button links to a Google Form owned by the practice's Google Workspace account, which is covered by the Workspace HIPAA BAA. Until a link is added, the button reads "Request form coming soon" and the page asks visitors to email instead.
+The "Open the request form" button links to a Google Form owned by the practice's Google Workspace account, which is covered by the Workspace HIPAA BAA. If `FORM_URL` is ever emptied, the button reads "Request form coming soon" and the page asks visitors to email instead.
 
-To connect your form, open `index.html`, find `const FORM_URL = '';` and paste the form's link between the quotes.
+To change the form, open `index.html`, find `const FORM_URL` and paste the new link between the quotes.
 
 Keep it HIPAA-safe:
 
