@@ -62,7 +62,7 @@ nav .links a:hover{opacity:1;text-decoration:underline}
 @media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
 
 /* about */
-.about .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px);align-items:start}
+.about .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px);align-items:center}
 .portrait{aspect-ratio:4/5;border-radius:20px;background:#fff;overflow:hidden}
 .portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;border-radius:20px;display:block}
 @media(max-width:760px){.about .wrap{grid-template-columns:minmax(0,1fr)}.portrait{aspect-ratio:16/10}}
@@ -106,6 +106,16 @@ dt{font-weight:700}dd{margin:0;color:var(--soft);overflow-wrap:anywhere}
 .btn[aria-disabled]{opacity:.6;cursor:default;pointer-events:none}
 .emerg{border-left:4px solid var(--accent);padding:12px 16px;background:var(--card);border-radius:0 12px 12px 0;font-size:15px;margin-top:8px}
 
+/* psypact + meet */
+.psypact{background:var(--deep);color:var(--onDeep)}
+.psypact .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.psypact p{color:#dcdbe8}
+.pp-badge{width:clamp(140px,18vw,200px);aspect-ratio:1;border-radius:50%;background:var(--accent);color:#241d38;display:grid;place-content:center;text-align:center;line-height:1}
+.pp-badge b{font-size:clamp(48px,6vw,72px);font-weight:800}.pp-badge span{font-size:17px;font-weight:700;margin-top:4px}
+.meet .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px);align-items:start}
+.meet h3{margin-top:1.4em}.meet .tags{margin:-4px 0 8px}
+.portrait.tall{aspect-ratio:520/593;position:sticky;top:96px}
+@media(max-width:760px){.psypact .wrap,.meet .wrap{grid-template-columns:minmax(0,1fr)}.portrait.tall{position:static;aspect-ratio:4/5}}
 /* tags */
 .tags{display:flex;flex-wrap:wrap;gap:8px}.tag{background:var(--sky);border-radius:999px;padding:6px 14px;font-size:15px;font-weight:600}
 footer{background:var(--deep);color:#dcdbe8;font-size:15px}
@@ -121,7 +131,7 @@ footer .ph{background:rgba(255,225,140,.18);color:#ffe29a;outline-color:rgba(255
   <nav aria-label="Main">
     <a class="brand" href="#top"><img class="mark" src="images/logo-mark.png" alt="" width="44" height="44"><span>Crawford Psychological Services</span></a>
     <div class="links">
-      <a href="#about">About</a><a href="#services">Services</a><a href="#first-visit">First visit</a><a href="#fees">Fees</a><a href="#contact">Contact</a>
+      <a href="#about">About</a><a href="#psypact">PSYPACT</a><a href="#meet">Dr. Crawford</a><a href="#services">Services</a><a href="#fees">Fees</a><a href="#contact">Contact</a>
     </div>
     <a class="btn" href="#contact">Free consultation</a>
   </nav>
@@ -149,15 +159,40 @@ footer .ph{background:rgba(255,225,140,.18);color:#ffe29a;outline-color:rgba(255
 
 <section class="about band" id="about">
   <div class="wrap">
-    <div class="portrait"><img src="images/dr-crawford.webp" alt="Dr. Luke Crawford" width="1080" height="810" loading="lazy">
-    </div>
+    <div class="portrait"><img src="images/dr-crawford.webp" alt="Dr. Luke Crawford in a navy suit, smiling with arms crossed" width="1080" height="810" loading="lazy"></div>
     <div>
-      <h2>Meet Dr. Luke Crawford</h2>
-      <p>Dr. Crawford is a licensed clinical health psychologist. He trained in public and private hospitals and VA medical centers, working with patients managing physical and mental health conditions at the same time.</p>
-      <p>His clinical interests include anxiety, depression, trauma, OCD, stress, sleep and chronic pain. Therapy is structured, collaborative and grounded in approaches with strong research support.</p>
-      <p><span class="ph">Optional: degree and school, Florida license number, and a short personal note.</span></p>
-      <h3>Approaches</h3>
+      <h2>About Crawford Psychological Services</h2>
+      <p>Crawford Psychological Services is a dedicated psychology practice committed to helping individuals better understand themselves, navigate life’s challenges, and build meaningful, lasting change. Through an individualized, evidence-based approach, we work collaboratively with each client to address their unique needs, strengthen coping skills, and support emotional well-being. Our approach emphasizes compassion, collaboration, and thoughtful care, recognizing that each person brings their own experiences, strengths, and goals to the therapeutic process.</p>
+      <p>We offer virtual psychological services designed to make high-quality mental health care more accessible and convenient. Whether you are experiencing anxiety, navigating a life transition, struggling with persistent patterns, or simply seeking a deeper understanding of yourself, our therapists provide a supportive, professional environment where you can feel heard, gain insight, and work toward a more fulfilling life. You don’t have to navigate life’s challenges alone. We invite you to take the first step toward greater understanding, resilience, and well-being.</p>
+    </div>
+  </div>
+</section>
+
+<section class="psypact band" id="psypact">
+  <div class="wrap">
+    <div class="pp-badge" aria-hidden="true"><b>44</b><span>states</span></div>
+    <div>
+      <h2>Therapy from the comfort of your home.</h2>
+      <p>Virtual therapy is currently available in 44 states through The Psychology Interjurisdictional Compact (PSYPACT®).</p>
+      <p>For a list of PSYPACT® participating states, please see their website:</p>
+      <a class="btn" href="https://psypact.gov/page/psypactmap" target="_blank" rel="noopener">See the PSYPACT state map</a>
+    </div>
+  </div>
+</section>
+
+<section class="meet band" id="meet">
+  <div class="wrap">
+    <div class="portrait tall"><img src="images/dr-crawford-2.webp" alt="Dr. Luke Crawford outdoors in a purple shirt, arms crossed" width="520" height="593" loading="lazy"></div>
+    <div>
+      <h2>Meet Dr. Crawford</h2>
+      <p>Dr. Luke Crawford is a Licensed Clinical Health Psychologist offering therapy via telehealth throughout Florida and participating PSYPACT states.</p>
+      <p>He began his training in various healthcare systems including public and private hospitals as well as VA medical centers, working with patients managing co-occurring complex physical and mental health conditions.</p>
+      <p>Dr. Crawford discovered his passion for helping individuals navigate life’s challenges and supporting their well-being across all stages of life. In his private practice, he integrates his clinical interests in anxiety, depression, trauma, obsessive-compulsive disorder (OCD), stress management, and the connection between physical and psychological health including managing sleep difficulties and chronic pain. He is also interested in helping individuals navigate life transitions, develop healthier coping strategies, and better understand the patterns that influence their thoughts, emotions, and behaviors. Through a collaborative and individualized approach, Dr. Crawford strives to empower clients with the tools and strategies they need to foster personal growth, build resilience, and achieve lasting improvements in their overall well-being.</p>
+      <h3>Clinical Focus</h3>
+      <p>Dr. Crawford’s clinical work focuses on evidence-based treatments for anxiety, depression, obsessive-compulsive disorder (OCD), trauma-related concerns, sleep difficulties, and challenges associated with physical health conditions. He integrates Cognitive Behavioral Therapy (CBT), Cognitive Behavioral Therapy for Insomnia (CBT-I), Cognitive Behavioral Therapy for Chronic Pain (CBT-CP), Cognitive Processing Therapy (CPT), and Exposure and Response Prevention (ERP) to help individuals address unhelpful thought patterns, develop effective coping strategies, and improve daily functioning. His approach also incorporates principles of Positive Psychology to foster resilience, enhance personal strengths, and promote meaningful, lasting well-being. Through an individualized and collaborative approach, Dr. Crawford strives to help clients better understand themselves, navigate life’s challenges, and build the skills necessary to support long-term psychological and physical health.</p>
       <div class="tags" id="tags"></div>
+      <h3>What We Strive For</h3>
+      <p>Throughout his clinical experience, Dr. Crawford has had the privilege of helping individuals navigate deeply personal challenges and complex life experiences. He believes that each person’s struggles deserve to be met with compassion, understanding, and curiosity rather than judgment. Therapy provides an opportunity to explore thoughts and emotions, gain insight into personal experiences, and develop new ways of navigating life’s challenges. His goal is to create a supportive, nonjudgmental space where individuals feel comfortable being themselves, working toward meaningful change, and building a more balanced and fulfilling life.</p>
     </div>
   </div>
 </section>
