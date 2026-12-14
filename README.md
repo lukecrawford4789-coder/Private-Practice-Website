@@ -9,10 +9,14 @@ Search `index.html` for `class="ph"`. Each one is highlighted text still to conf
 - Fees and insurance
 - Office hours
 - Phone number
-- Professional photo
+
 - Optional: degree, school and Florida license number
 
 When they are all filled in, delete the yellow "Draft preview" line near the top of the page.
+
+## Logo and photos
+
+The logo and Dr. Crawford's photo are in the `images` folder (taken from the previous website). `favicon.png` and `apple-touch-icon.png` are the small browser-tab and phone icons. To swap a picture, replace the file with one of the same name.
 
 ## Consultation request form (Google Forms)
 
