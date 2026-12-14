@@ -5,8 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Crawford Psychological Services</title>
 <meta name="description" content="Dr. Luke Crawford, licensed clinical health psychologist based in St. Petersburg, FL. Evidence-based therapy for anxiety, insomnia, chronic pain, depression and trauma, offered virtually across Florida and PSYPACT states.">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:title" content="Crawford Psychological Services">
+<meta property="og:image" content="https://crawfordpsychologicalservices.com/images/logo.webp">
 <meta property="og:description" content="Evidence-based therapy for mind and body, by secure telehealth across Florida and PSYPACT states.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -38,7 +40,7 @@ p{margin:0 0 1em;max-width:66ch}
 header{position:sticky;top:0;z-index:5;background:var(--deep);color:var(--onDeep);border-bottom:1px solid rgba(255,255,255,.08)}
 nav{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding:12px max(5vw,16px)}
 .brand{font-weight:800;font-size:19px;text-decoration:none;display:flex;align-items:center;gap:10px;margin-right:auto}
-.mark{width:34px;height:34px;border-radius:50%;background:var(--accent);display:grid;place-items:center;color:#241d38;font-size:15px;font-weight:800}
+.mark{width:44px;height:44px;border-radius:10px;background:#fff;flex:none}
 nav .links{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
 nav .links a{text-decoration:none;opacity:.88;padding:10px 0}
 nav .links a:hover{opacity:1;text-decoration:underline}
@@ -55,12 +57,14 @@ nav .links a:hover{opacity:1;text-decoration:underline}
 .hero .ph{background:rgba(255,225,140,.18);color:#ffe29a;outline-color:rgba(255,226,154,.5)}
 .facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:32px;font-size:15px;color:#dcdbe8}
 .facts b{display:block;color:#fff;font-size:17px}
+.hero-logo{background:#fefefe;border-radius:28px;padding:clamp(16px,3vw,32px);box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.hero-logo img{display:block;width:100%;height:auto}
 @media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
 
 /* about */
 .about .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px);align-items:start}
-.portrait{aspect-ratio:4/5;border-radius:20px;background:var(--sky);display:grid;place-items:center;text-align:center;color:var(--soft);font-size:15px;padding:24px;border:2px dashed var(--line)}
-.portrait svg{width:45%;opacity:.5;margin-bottom:12px}
+.portrait{aspect-ratio:4/5;border-radius:20px;background:#fff;overflow:hidden}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;border-radius:20px;display:block}
 @media(max-width:760px){.about .wrap{grid-template-columns:minmax(0,1fr)}.portrait{aspect-ratio:16/10}}
 
 /* services */
@@ -93,7 +97,7 @@ nav .links a:hover{opacity:1;text-decoration:underline}
 .visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px)}
 @media(max-width:860px){.visit .wrap{grid-template-columns:minmax(0,1fr)}}
 dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 20px;margin:0 0 24px}
-dt{font-weight:700}dd{margin:0;color:var(--soft)}
+dt{font-weight:700}dd{margin:0;color:var(--soft);overflow-wrap:anywhere}
 .hours{display:grid;gap:6px;margin-bottom:24px}
 .hours div{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:6px 0;gap:12px}
 .req{background:var(--sky);border-radius:20px;padding:clamp(20px,3vw,36px);display:grid;gap:14px;align-content:start;justify-items:start}
@@ -115,7 +119,7 @@ footer .ph{background:rgba(255,225,140,.18);color:#ffe29a;outline-color:rgba(255
 
 <header>
   <nav aria-label="Main">
-    <a class="brand" href="#top"><span class="mark">CP</span><span>Crawford Psychological Services</span></a>
+    <a class="brand" href="#top"><img class="mark" src="images/logo-mark.png" alt="" width="44" height="44"><span>Crawford Psychological Services</span></a>
     <div class="links">
       <a href="#about">About</a><a href="#services">Services</a><a href="#first-visit">First visit</a><a href="#fees">Fees</a><a href="#contact">Contact</a>
     </div>
@@ -139,71 +143,13 @@ footer .ph{background:rgba(255,225,140,.18);color:#ffe29a;outline-color:rgba(255
       </div>
     </div>
 
-    <svg viewBox="0 0 560 440" role="img" aria-label="Illustration of a calm, sunlit room with two armchairs, a desk, a plant and a large window">
-      <defs>
-        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6dcf3"/><stop offset="1" stop-color="#f5f0fa"/></linearGradient>
-        <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a5168"/><stop offset="1" stop-color="#40465b"/></linearGradient>
-        <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#30364a"/><stop offset="1" stop-color="#262b38"/></linearGradient>
-        <clipPath id="win"><rect x="250" y="40" width="250" height="220" rx="10"/></clipPath>
-      </defs>
-      <rect x="0" y="0" width="560" height="440" rx="28" fill="url(#wall)"/>
-      <path d="M0 330 H560 V412 a28 28 0 0 1 -28 28 H28 a28 28 0 0 1 -28 -28Z" fill="url(#floor)"/>
-      <!-- window -->
-      <g clip-path="url(#win)">
-        <rect x="250" y="40" width="250" height="220" fill="url(#sky)"/>
-        <circle cx="430" cy="120" r="34" fill="#fff6ea"/>
-        <path d="M250 210 Q300 170 350 200 T450 190 T520 200 V260 H250Z" fill="#c9bde0"/>
-        <path d="M250 235 Q320 205 390 230 T520 225 V260 H250Z" fill="#b2a5cf"/>
-      </g>
-      <rect x="250" y="40" width="250" height="220" rx="10" fill="none" stroke="#f1eff6" stroke-width="8"/>
-      <line x1="375" y1="40" x2="375" y2="260" stroke="#f1eff6" stroke-width="6"/>
-      <line x1="250" y1="150" x2="500" y2="150" stroke="#f1eff6" stroke-width="6"/>
-      <rect x="240" y="258" width="270" height="12" rx="4" fill="#f1eff6"/>
-      <!-- light on floor -->
-      <path d="M260 330 L500 330 L560 420 L330 420Z" fill="#e6dcf3" opacity=".12"/>
-      <!-- frame art -->
-      <rect x="60" y="70" width="120" height="90" rx="6" fill="#30364a"/>
-      <rect x="70" y="80" width="100" height="70" rx="3" fill="#c3b5e3" opacity=".85"/>
-      <circle cx="140" cy="102" r="12" fill="#f3eefa"/>
-      <path d="M70 150 L110 110 L140 140 L170 120 V150Z" fill="#8c7bbd"/>
-      <!-- plant -->
-      <path d="M470 330 l-8 -48 h56 l-8 48z" fill="#f1eff6"/>
-      <path d="M462 282 h56 l-2 8 h-52z" fill="#d6d3e2"/>
-      <path d="M490 282 C470 240 450 230 440 200 C470 210 488 240 490 282Z" fill="#6fae8f"/>
-      <path d="M490 282 C500 230 520 215 540 200 C535 240 515 260 490 282Z" fill="#5a9a7b"/>
-      <path d="M490 282 C488 240 492 210 500 180 C510 215 504 250 490 282Z" fill="#7fc2a0"/>
-      <!-- desk -->
-      <ellipse cx="300" cy="400" rx="80" ry="10" fill="#1a1d27" opacity=".6"/>
-      <rect x="230" y="320" width="140" height="14" rx="4" fill="#f6f5fa"/>
-      <rect x="240" y="334" width="10" height="64" fill="#d6d3e2"/>
-      <rect x="350" y="334" width="10" height="64" fill="#d6d3e2"/>
-      <rect x="282" y="300" width="44" height="20" rx="3" fill="#c3b5e3"/>
-      <rect x="276" y="296" width="56" height="6" rx="3" fill="#ddd3f0"/>
-      <circle cx="350" cy="308" r="10" fill="#f1eff6"/><rect x="345" y="296" width="10" height="12" fill="#f1eff6"/>
-      <!-- chair left -->
-      <ellipse cx="120" cy="410" rx="78" ry="10" fill="#1a1d27" opacity=".6"/>
-      <path d="M58 300 q0 -40 40 -40 h46 q40 0 40 40 v40 h-126z" fill="#c3b5e3"/>
-      <path d="M58 300 q0 -40 40 -40 h10 q-30 6 -30 46 v34 h-20z" fill="#a594cf"/>
-      <rect x="48" y="320" width="146" height="44" rx="14" fill="#cfc3ea"/>
-      <rect x="48" y="350" width="146" height="14" rx="7" fill="#a594cf"/>
-      <rect x="64" y="364" width="8" height="40" fill="#262b38"/><rect x="170" y="364" width="8" height="40" fill="#262b38"/>
-      <!-- chair right -->
-      <ellipse cx="455" cy="412" rx="60" ry="8" fill="#1a1d27" opacity=".6"/>
-      <path d="M410 340 q0 -30 30 -30 h30 q30 0 30 30 v30 h-90z" fill="#f1eff6"/>
-      <rect x="402" y="352" width="106" height="34" rx="12" fill="#ffffff"/>
-      <rect x="402" y="374" width="106" height="12" rx="6" fill="#d6d3e2"/>
-      <rect x="414" y="386" width="7" height="24" fill="#262b38"/><rect x="489" y="386" width="7" height="24" fill="#262b38"/>
-    </svg>
+    <div class="hero-logo"><img src="images/logo.webp" alt="Crawford Psychological Services logo: two faces in profile surrounded by soft colored circles, with the words Heal, Grow, Thrive" width="995" height="802"></div>
   </div>
 </section>
 
 <section class="about band" id="about">
   <div class="wrap">
-    <div class="portrait">
-      <div>
-        <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="36" r="20" fill="currentColor"/><path d="M12 96 q0 -36 38 -36 q38 0 38 36z" fill="currentColor"/></svg>
-        <div><span class="ph">Professional photo of Dr. Crawford goes here</span></div>
-      </div>
+    <div class="portrait"><img src="images/dr-crawford.webp" alt="Dr. Luke Crawford" width="1080" height="810" loading="lazy">
     </div>
     <div>
       <h2>Meet Dr. Luke Crawford</h2>
